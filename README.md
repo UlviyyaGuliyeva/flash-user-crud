@@ -27,3 +27,10 @@ Server: http://127.0.0.1:5000
 | GET | /users/<id> | Tək istifadəçi |
 | PUT | /users/<id> | İstifadəçini yeniləyir |
 | DELETE | /users/<id> | İstifadəçini silir |
+
+## Test nümunəsi
+POST /users üçün nümunə body:
+```json
+{"name": "Aysel", "email": "aysel@example.com", "age": 20, "role": "student"}
+```
+Uğurlu cavab: `201 Created`. Email və ya name olmadıqda `400 Bad Request`, mövcud olmayan id üçün `404 Not Found` qaytarılır.
